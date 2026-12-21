@@ -4,7 +4,7 @@ All notable changes are recorded here. Format follows Keep a Changelog; versions
 
 ## [Unreleased]
 
-## [0.2.0] - 2026-11-05
+## [0.2.0] - 2026-12-21
 
 Lightman for people who work with people: consent, clients, expressed affect, engagement and
 talk time, a new interface, and one-line installers.

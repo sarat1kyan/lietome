@@ -70,6 +70,12 @@ packages = ["src/lightman"]
 # the built web UI is gitignored (built by CI and the release workflow) but ships in the wheel
 artifacts = ["src/lightman/api/static/**"]
 
+[tool.hatch.build.targets.sdist]
+only-include = ["src", "tests", "configs", "docs", "frontend", "scripts", "README.md", "LICENSE",
+  "CHANGELOG.md", "uv.lock"]
+# uv build makes the wheel from the sdist, so the UI has to be in both
+artifacts = ["src/lightman/api/static/**"]
+
 [project.urls]
 Homepage = "https://github.com/sarat1kyan/lietome"
 Documentation = "https://github.com/sarat1kyan/lietome/tree/main/docs"
